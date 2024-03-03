@@ -1,1 +1,1 @@
-![CS-160-frontend-cicd drawio (2)](https://github.com/ansleehk/CS-160-Frontend/assets/20890852/619f6385-8829-4e96-bdaa-10d852c7e294)
+![CS-160-frontend-cicd drawio (3)](https://github.com/ansleehk/CS-160-Frontend/assets/20890852/1c341efa-03b3-418f-b43c-d5e7e513ebe7)
